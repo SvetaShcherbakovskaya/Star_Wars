@@ -6,7 +6,9 @@
 
 :root {
     --primary-color: #eedb00;
+    --secondary-color: rgb(60, 69, 67);
 }
+
 body {
     font-family: 'Poppins', sans-serif;
     background-image: url("../images/sky.jpg");
@@ -15,7 +17,7 @@ body {
 }
 
 header, footer {
-    background-color: rgba(60, 69, 67, 0.6);
+    background-color: rgba(var(--secondary-color), 0.6);
 }
 
 header {
