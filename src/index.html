@@ -4,58 +4,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Star Wars</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="shortcut icon" href="../images/star-wars-icon-png-8.jpg" type="image/x-icon">
 </head>
 <body>
 <header>
     <nav>
-        <li class="button">Home</li>
-        <li class="button">About me</li>
-        <li class="button">Star Wars</li>
-        <li class="button">Contact</li>
+        <ul class="row list-unstyled">
+            <li class="col-sm-3">Home</li>
+            <li class="col-sm-3">About me</li>
+            <li class="col-sm-3">Star Wars</li>
+            <li class="col-sm-3">Contact</li>
+        </ul>
     </nav>
     <h1>Luke Skywalker</h1>
 </header>
 <main>
-    <section class="left">
-        <img src="../images/main.jpg" alt="Luke Skywalker">
-    </section>
-    <section class="right">
-        <h2>Dream team</h2>
-                <img src="../images/friend1.jpg" alt="Friend">
-                <img src="../images/friend2.jpg" alt="Friend2">
-                <img src="../images/friend3.jpg" alt="Friend3">
-                <img src="../images/friend4.jpg" alt="Friend4">
-                <img src="../images/friend5.jpg" alt="Friend5">
-                <img src="../images/friend6.jpg" alt="Friend6">
-                <img class="rounded-bottom-left" src="../images/friend7.jpg" alt="Friend7">
-                <img src="../images/friend8.jpg" alt="Friend8">
-                <img class="rounded-bottom-right" src="../images/friend9.jpg" alt="Friend9">
-    </section>
-    <p class="far-galaxy">
-        It is a period of civil war.
-        Rebel spaceships, striking
-        from a hidden base, have won
-        their first victory against
-        the evil Galactic Empire.
+    <section class="container">
+        <div class="row">
+            <section class="col-md-4">
+                <img class="w-100" src="../images/main.jpg" alt="Luke Skywalker">
+            </section>
+            <section class="col-12 col-md-2">
+            <p class="far-galaxy">
+                It is a period of civil war.
+                Rebel spaceships, striking
+                from a hidden base, have won
+                their first victory against
+                the evil Galactic Empire.
 
-        During the battle, Rebel
-        spies managed to steal secret
-        plans to the Empire's
-        ultimate weapon, the DEATH
-        STAR, an armored space
-        station with enough power
-        to destroy an entire planet.
+                During the battle, Rebel
+                spies managed to steal secret
+                plans to the Empire's
+                ultimate weapon, the DEATH
+                STAR, an armored space
+                station with enough power
+                to destroy an entire planet.
 
-        Pursued by the Empire's
-        sinister agents, Princess
-        Leia races home aboard her
-        starship, custodian of the
-        stolen plans that can save her
-        people and restore
-        freedom to the galaxy....
-    </p>
+                Pursued by the Empire's
+                sinister agents, Princess
+                Leia races home aboard her
+                starship, custodian of the
+                stolen plans that can save her
+                people and restore
+                freedom to the galaxy....
+            </p>
+            </section>
+            <section class="col-12 col-md-6">
+                <h2>Dream team</h2>
+                <div class="row">
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend1.jpg" alt="Friend1">
+                    </figure>
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend2.jpg" alt="Friend2">
+                    </figure>
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend3.jpg" alt="Friend3">
+                    </figure>
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend4.jpg" alt="Friend4">
+                    </figure>
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend5.jpg" alt="Friend5">
+                    </figure>
+
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend6.jpg" alt="Friend6">
+                    </figure>
+
+                    <figure class="col-md-4">
+                        <img class="w-100 rounded-bottom-start" src="../images/friend7.jpg" alt="Friend7">
+                    </figure>
+
+                    <figure class="col-md-4">
+                        <img class="w-100" src="../images/friend8.jpg" alt="Friend8">
+                    </figure>
+                    <figure class="col-md-4">
+                        <img class="w-100 rounded-bottom-end" src="../images/friend9.jpg" alt="Friend9">
+                    </figure>
+                </div>
+            </section>
+
+        </div>
+    </section>
+
 </main>
 <footer>
     <div lass="button">Sent me email</div>
